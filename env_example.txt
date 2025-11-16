@@ -1,0 +1,32 @@
+# AI Receptionist for Lawyers - Environment Configuration
+
+# Twilio Configuration
+TWILIO_ACCOUNT_SID=your_twilio_account_sid_here
+TWILIO_AUTH_TOKEN=your_twilio_auth_token_here
+TWILIO_PHONE_NUMBER=+1234567890
+
+# OpenAI Configuration (for Whisper Speech-to-Text)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Anthropic Configuration (for Claude LLM)
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# ElevenLabs Configuration (for Text-to-Speech)
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+
+# Optional: Custom voice ID for ElevenLabs
+ELEVENLABS_VOICE_ID=21m00Tcm4TlvDq8ikWAM
+
+# FileVine Integration (Optional)
+FILEVINE_API_TOKEN=your_filevine_api_token_here
+FILEVINE_BASE_URL=https://api.filevine.io/v2
+FILEVINE_USER_ID=your_filevine_user_id_here
+FILEVINE_ORG_ID=your_filevine_org_id_here
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+DEBUG=True
+
+# Webhook URLs (replace with your actual domain)
+WEBHOOK_BASE_URL=https://your-domain.com
